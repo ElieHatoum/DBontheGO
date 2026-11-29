@@ -1,0 +1,12 @@
+# Fichiers de base de données (journal) et fichiers temporaires de compaction
+*.db
+*.tmp
+
+# Binaires et artefacts Go
+/dbonthego
+*.test
+*.out
+*.prof
+
+# Python (bench/plot.py)
+__pycache__/
